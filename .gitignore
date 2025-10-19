@@ -1,0 +1,53 @@
+# Laravel
+/web-server/vendor/
+/web-server/node_modules/
+/web-server/public/hot
+/web-server/public/storage
+/web-server/storage/*.key
+/web-server/.env
+/web-server/.env.backup
+/web-server/.phpunit.result.cache
+/web-server/docker-compose.override.yml
+/web-server/Homestead.json
+/web-server/Homestead.yaml
+/web-server/npm-debug.log
+/web-server/yarn-error.log
+
+# Docker
+.env
+.env.local
+.env.*.local
+
+# Database
+db_data/
+/db_data/
+
+# Logs
+*.log
+/logs/
+/waf-nginx-crs/logs/
+/web-server/storage/logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing files
+sqlmap_output/
+*.pyc
+__pycache__/
+
+# Temporary files
+*.tmp
+*.temp
